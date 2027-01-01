@@ -5,6 +5,13 @@ Todos los cambios de Selega, de la versión más nueva a la más vieja. Formato 
 [SemVer](https://semver.org/lang/es/). Cada deploy sube el patch y suma acá su sección: sin ella
 el build no sale.
 
+## [1.0.11] - 2027-01-01
+
+### Seguridad
+- `@xmldom/xmldom` pasa a 0.8.15 (lectura del XML de las firmas): cierra los avisos publicados,
+  entre ellos archivos armados a propósito para dejar el servidor ocupado.
+- La imagen usa Node 24.24.0, la versión de seguridad del 9/12.
+
 ## [1.0.10] - 2026-11-20
 
 ### Seguridad

@@ -1,5 +1,5 @@
 # Imagen base fijada por digest (node:24-slim, LTS) para builds reproducibles.
-FROM node:24-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
+FROM node:24-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
 WORKDIR /app
 # OCR para PDFs escaneados: Tesseract (+ español) y poppler (pdftoppm) horneados.
 # hadolint ignore=DL3008  (Debian slim solo sirve el último; pinnear versiones se rompe en cada update del repo)
